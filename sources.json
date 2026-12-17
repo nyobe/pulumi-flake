@@ -1,26 +1,26 @@
 {
   "x86_64-darwin": {
-    "name": "pulumi-v3.280.0-darwin-x64.tar.gz",
-    "url": "https://github.com/pulumi/pulumi/releases/download/v3.280.0/pulumi-v3.280.0-darwin-x64.tar.gz",
-    "hash": "sha512-DWCbRCkojyz7Twg6c7tA63xWY+o6XCsH2d6uL04YqT2DeX3hvXGLPDNIFS0l/JYYHOmW64dBQ5FQXPioV0VJEg==",
-    "version": "v3.280.0"
+    "name": "pulumi-v3.281.0-darwin-x64.tar.gz",
+    "url": "https://github.com/pulumi/pulumi/releases/download/v3.281.0/pulumi-v3.281.0-darwin-x64.tar.gz",
+    "hash": "sha512-sr4LRb4Z10eCdsyNbhjnG5i1AmNDOYPZNgFCPejdiPdHrxkbxFSkKAtNWDhtntewA7nkKn25xEWWQWTD7sXb7A==",
+    "version": "v3.281.0"
   },
   "aarch64-darwin": {
-    "name": "pulumi-v3.280.0-darwin-arm64.tar.gz",
-    "url": "https://github.com/pulumi/pulumi/releases/download/v3.280.0/pulumi-v3.280.0-darwin-arm64.tar.gz",
-    "hash": "sha512-NJlJJD2osjzOYVVYKXzzSVUXsyZ/Z+f3165GKfdrlgviripnWMLu+6/0ZSxqYJw6J13lTt01KCZgmwelceFbIg==",
-    "version": "v3.280.0"
+    "name": "pulumi-v3.281.0-darwin-arm64.tar.gz",
+    "url": "https://github.com/pulumi/pulumi/releases/download/v3.281.0/pulumi-v3.281.0-darwin-arm64.tar.gz",
+    "hash": "sha512-EqUc4/iJge7RgZrZyID08vR1ngnaxEgsTT6zKjoGrbPo43/ntXD8sr+JpjA8Jxd8b016me5G9BIOaJtvGBSOjA==",
+    "version": "v3.281.0"
   },
   "x86_64-linux": {
-    "name": "pulumi-v3.280.0-linux-x64.tar.gz",
-    "url": "https://github.com/pulumi/pulumi/releases/download/v3.280.0/pulumi-v3.280.0-linux-x64.tar.gz",
-    "hash": "sha512-yAHIaVBEuzwo+7VoQZ1BLuUyNCp3LjwYtEUNf8zFrHbkV5T9nCyhRDPP9JADV5PXVSRC1LNEnyP4TkhxKnGESw==",
-    "version": "v3.280.0"
+    "name": "pulumi-v3.281.0-linux-x64.tar.gz",
+    "url": "https://github.com/pulumi/pulumi/releases/download/v3.281.0/pulumi-v3.281.0-linux-x64.tar.gz",
+    "hash": "sha512-mBQd3ZS/Xoh2DGDiVHYO+NzdYCuSDbvwdJkbxAPAqQ7mgnh4Rj5yVz9MoMRvG8TZ2On8WdwX+X+X1V0Ox1YkJA==",
+    "version": "v3.281.0"
   },
   "aarch64-linux": {
-    "name": "pulumi-v3.280.0-linux-arm64.tar.gz",
-    "url": "https://github.com/pulumi/pulumi/releases/download/v3.280.0/pulumi-v3.280.0-linux-arm64.tar.gz",
-    "hash": "sha512-Ld0EptG2xP6tJxG1IA/MCUaX2uJ4oOMlTlukYO2MAI71ZWM95JNFSctRtmgSA07zCR1pZCTIpWhHeqYBvFHCfQ==",
-    "version": "v3.280.0"
+    "name": "pulumi-v3.281.0-linux-arm64.tar.gz",
+    "url": "https://github.com/pulumi/pulumi/releases/download/v3.281.0/pulumi-v3.281.0-linux-arm64.tar.gz",
+    "hash": "sha512-K80ukZ7TQMam7gPhHTFnItweolUqMgqamjn5d2pROBMp4HOCqeoNBzp4EiRbXuGhq1HZkTPAKfCuksZTsn+mwA==",
+    "version": "v3.281.0"
   }
 }
